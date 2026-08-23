@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    
+    <!-- SEO & Primary Metadata -->
+    <title>KULTUR SOCIAL CORNER — Coffee, Conversations & Culture</title>
+    <meta name="description" content="KULTUR SOCIAL CORNER — Urban coffee space & social corner di Jl. Mendut Raya No.16. Nikmati Kopi Susu Kultur, espresso, artisan non-coffee & freshly baked croffles. Buka setiap hari 15.00 - 02.00 WIB.">
+    <meta name="keywords" content="kultur social corner, coffee shop jakarta, kopi susu kultur, croffle jakarta, cafe mendut, gowes santuy, urban coffee shop, tempat nongkrong jakarta, instagram coffee shop">
+    <meta name="author" content="KULTUR SOCIAL CORNER">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0B0B0B">
+
+    <!-- Open Graph (Facebook, WhatsApp, Discord, Telegram) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="KULTUR SOCIAL CORNER — Coffee, Conversations & Culture">
+    <meta property="og:description" content="Urban coffee space & social corner. Nikmati signature coffee, non-coffee, dan freshly baked bites. Buka setiap hari 15.00 - 02.00 WIB.">
+    <meta property="og:image" content="assets/images/hero/hero-coffee.svg">
+    <meta property="og:url" content="https://kultur-sc.github.io/">
+    <meta property="og:site_name" content="KULTUR SOCIAL CORNER">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="KULTUR SOCIAL CORNER — Coffee, Conversations & Culture">
+    <meta name="twitter:description" content="Coffee, conversations, and everything in between. Jl. Mendut Raya No.16.">
+    <meta name="twitter:image" content="assets/images/hero/hero-coffee.svg">
+
+    <!-- Favicon & Touch Icon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/branding/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/images/branding/favicon.svg">
+
+    <!-- Google Fonts: Space Grotesk & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Schema.org JSON-LD Structured Data for LocalBusiness / CoffeeShop -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CafeOrCoffeeShop",
+      "name": "KULTUR SOCIAL CORNER",
+      "image": "assets/images/hero/hero-coffee.svg",
+      "url": "https://kultur-sc.github.io/",
+      "telephone": "+6282311363925",
+      "priceRange": "Rp 15.000 - Rp 25.000",
+      "servesCuisine": "Coffee, Beverages, Croffle, Street Snacks",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jl. Mendut Raya No.16",
+        "addressLocality": "Jakarta",
+        "addressCountry": "ID"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+          "opens": "15:00",
+          "closes": "02:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/kultur.sc/"
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- ===================================================================
+         1. NAVBAR / HEADER (COMPACT & HIGH CONTRAST)
+         =================================================================== -->
+    <header class="site-header" id="navbar">
+        <div class="nav-container">
+            <!-- Brand Logo -->
+            <a href="#hero" class="brand-logo" aria-label="KULTUR SOCIAL CORNER Homepage">
+                <span class="brand-title">KULTUR</span>
+                <span class="brand-tag">SOCIAL</span>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="desktop-nav" aria-label="Primary Navigation">
+                <ul class="nav-menu">
+                    <li><a href="#bestseller" class="nav-link">BEST SELLERS</a></li>
+                    <li><a href="#menu" class="nav-link">MENU</a></li>
+                    <li><a href="#event" class="nav-link">COMMUNITY</a></li>
+                    <li><a href="#location" class="nav-link">LOCATION</a></li>
+                    <li><a href="#social" class="nav-link">SOCIAL</a></li>
+                </ul>
+            </nav>
+
+            <!-- Nav Actions -->
+            <div class="nav-actions">
+                <a href="https://wa.me/6282311363925?text=Halo%20KULTUR%20SOCIAL%20CORNER%2C%20saya%20mau%20order." data-config="whatsappLink" target="_blank" rel="noopener noreferrer" class="btn btn-nav-wa" aria-label="Order via WhatsApp">
+                    <svg class="icon-wa" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.634.07-1.782-.406-1.467-.608-2.42-2.102-2.493-2.2-.072-.099-.6-1.802-.6-1.536 0-.734.382-1.096.518-1.246.136-.149.297-.186.396-.186.099 0 .198.001.284.005.09.004.21-.034.33.253.123.297.42 1.025.457 1.1.037.074.062.161.012.26-.05.099-.075.161-.149.248-.074.086-.157.193-.223.26-.074.074-.151.155-.065.303.087.148.386.637.828 1.031.57.508 1.05.665 1.199.739.148.074.235.062.322-.037.086-.099.37-.433.47-.582.099-.148.198-.124.334-.074.136.05.865.408 1.014.482.148.075.247.112.284.174.037.062.037.359-.107.764zM12 2C6.477 2 2 6.477 2 12c0 1.891.528 3.66 1.448 5.174L2 22l4.961-1.301C8.423 21.574 10.155 22 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18.2c-1.636 0-3.177-.47-4.485-1.284l-.322-.2-2.956.775.789-2.883-.213-.339A8.158 8.158 0 0 1 3.8 12c0-4.521 3.679-8.2 8.2-8.2 4.521 0 8.2 3.679 8.2 8.2 0 4.521-3.679 8.2-8.2 8.2z"/>
+                    </svg>
+                    <span>ORDER WA</span>
+                </a>
+
+                <!-- Mobile Hamburger Toggle -->
+                <button class="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-backdrop"></div>
+    <div class="mobile-nav-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+        <div class="mobile-nav-header">
+            <div class="mobile-brand">
+                <span class="brand-title">KULTUR</span>
+                <span class="brand-tag">SOCIAL</span>
+            </div>
+        </div>
+        <div class="mobile-nav-body">
+            <ul class="mobile-nav-links">
+                <li><a href="#hero">HOME</a></li>
+                <li><a href="#bestseller">BEST SELLERS</a></li>
+                <li><a href="#menu">FULL MENU</a></li>
+                <li><a href="#event">COMMUNITY &amp; EVENT</a></li>
+                <li><a href="#location">LOCATION &amp; HOURS</a></li>
+                <li><a href="#social">INSTAGRAM FEED</a></li>
+            </ul>
+
+            <div class="mobile-nav-footer">
+                <div class="mobile-info-item">
+                    <span class="info-label">HOURS</span>
+                    <span class="info-val" data-config="openingHours">03.00 PM — 02.00 AM</span>
+                </div>
+                <div class="mobile-info-item">
+                    <span class="info-label">ADDRESS</span>
+                    <span class="info-val" data-config="address">Jl. Mendut Raya No.16</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-block btn-mobile-wa" onclick="openGeneralWhatsApp()">
+                    <span>ORDER VIA WHATSAPP</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
+
+        <!-- ===============================================================
+             2. HERO SECTION (IMMEDIATE VISIBILITY, 2-COLUMN COMPOSITION)
+             =============================================================== -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-grid">
+                    
+                    <!-- Hero Left Content -->
+                    <div class="hero-left-content">
+                        <!-- Status Eyebrow -->
+                        <div class="hero-status-badge">
+                            <span class="status-indicator"></span>
+                            <span class="status-text">STATUS // BREWING DAILY &bull; <span data-config="openingDays">OPEN EVERYDAY</span></span>
+                        </div>
+
+                        <!-- Main Bold Typography -->
+                        <h1 class="hero-title">
+                            <span class="title-main">KULTUR</span>
+                            <span class="title-sub">SOCIAL CORNER</span>
+                        </h1>
+
+                        <!-- Tagline -->
+                        <p class="hero-tagline" data-config="tagline">
+                            "Coffee, conversations, and everything in between."
+                        </p>
+
+                        <!-- Opening Hours Card / Pill -->
+                        <div class="hero-hours-card">
+                            <div class="hours-icon">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <div class="hours-info">
+                                <span class="hours-label">OPERATING HOURS</span>
+                                <span class="hours-val"><strong data-config="openingDays">OPEN EVERYDAY</strong> &bull; <span data-config="openingHours">03.00 PM — 02.00 AM</span></span>
+                            </div>
+                        </div>
+
+                        <!-- CTA Group -->
+                        <div class="hero-cta-group">
+                            <a href="#menu" class="btn btn-primary">
+                                <span>VIEW MENU</span>
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                            </a>
+                            <button type="button" class="btn btn-secondary" onclick="openGeneralWhatsApp()">
+                                <svg class="icon-wa" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.634.07-1.782-.406-1.467-.608-2.42-2.102-2.493-2.2-.072-.099-.6-1.802-.6-1.536 0-.734.382-1.096.518-1.246.136-.149.297-.186.396-.186.099 0 .198.001.284.005.09.004.21-.034.33.253.123.297.42 1.025.457 1.1.037.074.062.161.012.26-.05.099-.075.161-.149.248-.074.086-.157.193-.223.26-.074.074-.151.155-.065.303.087.148.386.637.828 1.031.57.508 1.05.665 1.199.739.148.074.235.062.322-.037.086-.099.37-.433.47-.582.099-.148.198-.124.334-.074.136.05.865.408 1.014.482.148.075.247.112.284.174.037.062.037.359-.107.764zM12 2C6.477 2 2 6.477 2 12c0 1.891.528 3.66 1.448 5.174L2 22l4.961-1.301C8.423 21.574 10.155 22 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18.2c-1.636 0-3.177-.47-4.485-1.284l-.322-.2-2.956.775.789-2.883-.213-.339A8.158 8.158 0 0 1 3.8 12c0-4.521 3.679-8.2 8.2-8.2 4.521 0 8.2 3.679 8.2 8.2 0 4.521-3.679 8.2-8.2 8.2z"/>
+                                </svg>
+                                <span>ORDER NOW</span>
+                            </button>
+                        </div>
+
+                        <!-- Technical Coordinates / Address -->
+                        <div class="hero-footer-meta">
+                            <span class="meta-pill"><span data-config="address">Jl. Mendut Raya No.16</span></span>
+                            <span class="meta-dot">//</span>
+                            <span class="meta-pill">JAKARTA</span>
+                            <span class="meta-dot">//</span>
+                            <span class="meta-pill">URBAN COFFEE CULTURE</span>
+                        </div>
+                    </div>
+
+                    <!-- Hero Right Visual Card -->
+                    <div class="hero-right-visual">
+                        <div class="hero-card-frame">
+                            <img src="assets/images/hero/hero-coffee.svg" alt="Kultur Social Corner Signature Coffee" class="hero-coffee-img">
+                            <div class="hero-card-badge">
+                                <span class="badge-dot">✦</span>
+                                <span>FRESH ROASTED // DAILY BREW</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Streetwear Endless Marquee Banner (High Contrast White) -->
+        <div class="marquee-strip" aria-hidden="true">
+            <div class="marquee-track">
+                <span>KULTUR SOCIAL CORNER ✦ FRESH ROASTED COFFEE ✦ OPEN DAILY 15:00 - 02:00 ✦ GOWES SANTUY 22 AUGUST 2026 ✦ JL. MENDUT RAYA NO.16 ✦ URBAN COMMUNITY ✦ </span>
+                <span>KULTUR SOCIAL CORNER ✦ FRESH ROASTED COFFEE ✦ OPEN DAILY 15:00 - 02:00 ✦ GOWES SANTUY 22 AUGUST 2026 ✦ JL. MENDUT RAYA NO.16 ✦ URBAN COMMUNITY ✦ </span>
+            </div>
+        </div>
+
+        <!-- ===============================================================
+             3. BEST SELLER MINGGU INI
+             =============================================================== -->
+        <section class="section section-bestseller" id="bestseller">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge-wrap">
+                        <span class="section-badge">WEEKLY PICKS</span>
+                    </div>
+                    <h2 class="section-title">BEST SELLERS THIS WEEK</h2>
+                    <p class="section-subtitle">
+                        Tiga racikan &amp; kudapan paling favorit pilihan kawan kultur minggu ini.
+                    </p>
+                </div>
+
+                <!-- Best Seller Dynamic Grid Container -->
+                <div class="product-grid bestseller-grid" id="bestseller-grid">
+                    <!-- Cards are dynamically injected from menu.js via app.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ===============================================================
+             4. FULL MENU SECTION (COFFEE, NON-COFFEE, SNACK)
+             =============================================================== -->
+        <section class="section section-menu" id="menu">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge-wrap">
+                        <span class="section-badge">OUR CATALOGUE</span>
+                    </div>
+                    <h2 class="section-title">EXPLORE THE MENU</h2>
+                    <p class="section-subtitle">
+                        Espresso-based coffee, artisan non-coffee, dan crispy snacks pendamping obrolan santai.
+                    </p>
+                </div>
+
+                <!-- Category Tabs -->
+                <div class="category-tabs-wrap" role="tablist" aria-label="Menu Categories">
+                    <button class="category-tab active" data-category="all" role="tab" aria-selected="true">
+                        <span class="tab-dot">✦</span>
+                        <span>ALL ITEMS</span>
+                    </button>
+                    <button class="category-tab" data-category="coffee" role="tab" aria-selected="false">
+                        <span class="tab-dot">☕</span>
+                        <span>COFFEE</span>
+                    </button>
+                    <button class="category-tab" data-category="non-coffee" role="tab" aria-selected="false">
+                        <span class="tab-dot">🍵</span>
+                        <span>NON-COFFEE</span>
+                    </button>
+                    <button class="category-tab" data-category="snack" role="tab" aria-selected="false">
+                        <span class="tab-dot">🥐</span>
+                        <span>SNACKS &amp; BITES</span>
+                    </button>
+                </div>
+
+                <!-- Menu Dynamic Grid Container -->
+                <div class="product-grid menu-grid" id="menu-grid">
+                    <!-- Cards are dynamically injected from menu.js via app.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ===============================================================
+             5. EVENT / COMMUNITY SECTION
+             =============================================================== -->
+        <section class="section section-event" id="event">
+            <div class="container">
+                <div class="event-card-wrapper">
+                    <div class="event-card">
+                        <div class="event-visual">
+                            <img src="assets/images/events/gowes-santuy.svg" alt="Event Gowes Santuy - Kultur Social Corner" class="event-poster-img" loading="lazy">
+                        </div>
+                        <div class="event-content">
+                            <div class="event-tag-group">
+                                <span class="event-badge">COMMUNITY &amp; MOVEMENT</span>
+                                <span class="event-vol">VOL. 01 // 2026</span>
+                            </div>
+
+                            <h2 class="event-heading" data-config="eventTitle">GOWES SANTUY</h2>
+                            
+                            <div class="event-collab-box">
+                                <span class="collab-label">IN COLLABORATION WITH</span>
+                                <span class="collab-name" data-config="eventCollab">@cyclingvroem.klab</span>
+                            </div>
+
+                            <p class="event-desc">
+                                Ride together, vibe together. Urban rolling route finish di <strong>KULTUR SOCIAL CORNER</strong> dengan complimentary iced coffee untuk 30 riders pertama &amp; live community vinyl tunes.
+                            </p>
+
+                            <div class="event-meta-grid">
+                                <div class="event-meta-item">
+                                    <span class="meta-label">DATE</span>
+                                    <span class="meta-val" data-config="eventDate">22 AUGUST 2026</span>
+                                </div>
+                                <div class="event-meta-item">
+                                    <span class="meta-label">LOCATION</span>
+                                    <span class="meta-val" data-config="eventAddress">Jl. Mendut Raya No.16</span>
+                                </div>
+                            </div>
+
+                            <div class="event-actions">
+                                <a href="https://maps.app.goo.gl/j1deGttVkppkJW1Q7" data-config="eventMaps" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-event-map">
+                                    <span>VIEW LOCATION</span>
+                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===============================================================
+             6. LOCATION & HOURS
+             =============================================================== -->
+        <section class="section section-location" id="location">
+            <div class="container">
+                <div class="location-wrapper">
+                    <div class="location-info-panel">
+                        <div class="section-badge-wrap">
+                            <span class="section-badge">VISIT OUR SPACE</span>
+                        </div>
+                        <h2 class="location-title">COME &amp; HANG OUT</h2>
+                        <p class="location-desc">
+                            Tempat singgah nyaman untuk ngopi sore, work from cafe, ataupun obrolan larut malam bersama kawan.
+                        </p>
+
+                        <div class="info-blocks">
+                            <div class="info-block">
+                                <div class="info-icon">
+                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                </div>
+                                <div class="info-text">
+                                    <span class="info-heading">ADDRESS</span>
+                                    <p class="info-detail" data-config="address">Jl. Mendut Raya No.16</p>
+                                    <span class="info-sub">Jakarta, Indonesia</span>
+                                </div>
+                            </div>
+
+                            <div class="info-block">
+                                <div class="info-icon">
+                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                                </div>
+                                <div class="info-text">
+                                    <span class="info-heading">OPERATING HOURS</span>
+                                    <p class="info-detail"><span data-config="openingDays">OPEN EVERYDAY</span></p>
+                                    <span class="info-sub" data-config="openingHours">03.00 PM — 02.00 AM</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="location-actions">
+                            <a href="https://maps.app.goo.gl/j1deGttVkppkJW1Q7" data-config="googleMaps" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                <span>OPEN GOOGLE MAPS</span>
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                            </a>
+                            <button type="button" class="btn btn-secondary btn-copy-address" aria-label="Salin Alamat">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                                <span>SALIN ALAMAT</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Visual Dark Map Preview Card -->
+                    <div class="location-map-card">
+                        <div class="map-visual-placeholder">
+                            <div class="map-grid-mesh"></div>
+                            <div class="map-marker-wrap">
+                                <div class="map-pulse-ring"></div>
+                                <div class="map-pin">
+                                    <span class="pin-symbol">K</span>
+                                </div>
+                                <div class="map-tooltip">
+                                    <strong>KULTUR SOCIAL CORNER</strong>
+                                    <span>Jl. Mendut Raya No.16</span>
+                                </div>
+                            </div>
+                            <div class="map-coords-badge">
+                                <span>-6.2088° S, 106.8456° E // JAKARTA</span>
+                            </div>
+                            <a href="https://maps.app.goo.gl/j1deGttVkppkJW1Q7" data-config="googleMaps" target="_blank" rel="noopener noreferrer" class="map-overlay-cta" aria-label="Buka Rute di Google Maps">
+                                <span>BUKA RUTE GOOGLE MAPS ↗</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===============================================================
+             7. INSTAGRAM & SOCIAL COMMUNITY
+             =============================================================== -->
+        <section class="section section-social" id="social">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge-wrap">
+                        <span class="section-badge">SOCIAL MEDIA</span>
+                    </div>
+                    <h2 class="section-title">FOLLOW THE CULTURE</h2>
+                    <p class="section-subtitle">
+                        Ikuti keseharian, update rilisan menu baru, dan community meetup di Instagram kami.
+                    </p>
+                    <div class="social-header-cta">
+                        <a href="https://www.instagram.com/kultur.sc/" data-config="instagram" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <span data-config="instagramHandle">@kultur.sc</span>
+                            <span class="btn-divider">//</span>
+                            <span>VISIT INSTAGRAM ↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 6-Item Aesthetic Feed Grid -->
+                <div class="social-grid">
+                    <a href="https://www.instagram.com/kultur.sc/" data-config="instagram" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Instagram Post 1">
+                        <img src="assets/images/social/social-1.svg" alt="Kultur Social Corner Barista" loading="lazy" class="social-img">
+                        <div class="social-overlay">
+                            <span class="social-tag">#BARISTA</span>
+                            <span class="social-action">VIEW ON INSTAGRAM ↗</span>
+                        </div>
+                    </a>
+                    <a href="https://www.instagram.com/kultur.sc/" data-config="instagram" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Instagram Post 2">
+                        <img src="assets/images/social/social-2.svg" alt="Kultur Social Corner Lifestyle" loading="lazy" class="social-img">
+                        <div class="social-overlay">
+                            <span class="social-tag">#LIFESTYLE</span>
+                            <span class="social-action">VIEW ON INSTAGRAM ↗</span>
+                        </div>
+                    </a>
+                    <a href="https://www.instagram.com/kultur.sc/" data-config="instagram" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Instagram Post 3">
+                        <img src="assets/images/social/social-3.svg" alt="Kultur Social Corner Space" loading="lazy" class="social-img">
+                        <div class="social-overlay">
+                            <span class="social-tag">#SPACE</span>
+                            <span class="social-action">VIEW ON INSTAGRAM ↗</span>
+                        </div>
+                    </a>
+                    <a href="https://www.instagram.com/kultur.sc/" data-config="instagram" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Instagram Post 4">
+                        <img src="assets/images/social/social-4.svg" alt="Gowes Santuy Community" loading="lazy" class="social-img">
+                        <div class="social-overlay">
+                            <span class="social-tag">#COMMUNITY</span>
+                            <span class="social-action">VIEW ON INSTAGRAM ↗</span>
+                        </div>
+                    </a>
+                    <a href="https://www.instagram.com/kultur.sc/" data-config="instagram" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Instagram Post 5">
+                        <img src="assets/images/social/social-5.svg" alt="Croffle and Kopi Susu" loading="lazy" class="social-img">
+                        <div class="social-overlay">
+                            <span class="social-tag">#DAILYPICKS</span>
+                            <span class="social-action">VIEW ON INSTAGRAM ↗</span>
+                        </div>
+                    </a>
+                    <a href="https://www.instagram.com/kultur.sc/" data-config="instagram" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Instagram Post 6">
+                        <img src="assets/images/social/social-6.svg" alt="Vinyl and Music" loading="lazy" class="social-img">
+                        <div class="social-overlay">
+                            <span class="social-tag">#MUSIC</span>
+                            <span class="social-action">VIEW ON INSTAGRAM ↗</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================================================================
+         8. FOOTER
+         =================================================================== -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-top">
+                <div class="footer-col footer-col-brand">
+                    <div class="footer-brand">
+                        <span class="brand-title">KULTUR</span>
+                        <span class="brand-tag">SOCIAL</span>
+                    </div>
+                    <p class="footer-tagline" data-config="tagline">
+                        "Coffee, conversations, and everything in between."
+                    </p>
+                    <div class="footer-badge">
+                        <span>EST. 2026 // JAKARTA</span>
+                    </div>
+                </div>
+
+                <div class="footer-col footer-col-nav">
+                    <h4 class="footer-heading">NAVIGATION</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#bestseller">Best Sellers</a></li>
+                        <li><a href="#menu">Full Menu</a></li>
+                        <li><a href="#event">Community &amp; Event</a></li>
+                        <li><a href="#location">Location &amp; Hours</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col footer-col-hours">
+                    <h4 class="footer-heading">HOURS &amp; VISIT</h4>
+                    <p class="footer-detail-main" data-config="openingDays">OPEN EVERYDAY</p>
+                    <p class="footer-detail-sub" data-config="openingHours">03.00 PM — 02.00 AM</p>
+                    <p class="footer-address" data-config="address">Jl. Mendut Raya No.16</p>
+                </div>
+
+                <div class="footer-col footer-col-contact">
+                    <h4 class="footer-heading">GET IN TOUCH</h4>
+                    <div class="footer-contacts">
+                        <a href="https://wa.me/6282311363925?text=Halo%20KULTUR%20SOCIAL%20CORNER%2C%20saya%20mau%20order." data-config="whatsappLink" target="_blank" rel="noopener noreferrer" class="footer-contact-link">
+                            <svg class="icon-wa" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.634.07-1.782-.406-1.467-.608-2.42-2.102-2.493-2.2-.072-.099-.6-1.802-.6-1.536 0-.734.382-1.096.518-1.246.136-.149.297-.186.396-.186.099 0 .198.001.284.005.09.004.21-.034.33.253.123.297.42 1.025.457 1.1.037.074.062.161.012.26-.05.099-.075.161-.149.248-.074.086-.157.193-.223.26-.074.074-.151.155-.065.303.087.148.386.637.828 1.031.57.508 1.05.665 1.199.739.148.074.235.062.322-.037.086-.099.37-.433.47-.582.099-.148.198-.124.334-.074.136.05.865.408 1.014.482.148.075.247.112.284.174.037.062.037.359-.107.764zM12 2C6.477 2 2 6.477 2 12c0 1.891.528 3.66 1.448 5.174L2 22l4.961-1.301C8.423 21.574 10.155 22 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18.2c-1.636 0-3.177-.47-4.485-1.284l-.322-.2-2.956.775.789-2.883-.213-.339A8.158 8.158 0 0 1 3.8 12c0-4.521 3.679-8.2 8.2-8.2 4.521 0 8.2 3.679 8.2 8.2 0 4.521-3.679 8.2-8.2 8.2z"/>
+                            </svg>
+                            <span>WhatsApp: 0823-1136-3925</span>
+                        </a>
+                        <a href="https://www.instagram.com/kultur.sc/" data-config="instagram" target="_blank" rel="noopener noreferrer" class="footer-contact-link">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            <span data-config="instagramHandle">@kultur.sc</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copy">
+                    &copy; 2026 <strong>KULTUR SOCIAL CORNER</strong>. All rights reserved.
+                </p>
+                <p class="footer-credit">
+                    Designed for Urban Coffee Culture &bull; Hosted on GitHub Pages
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================
+         9. FLOATING WHATSAPP BUTTON (MOBILE-FIRST ACCESS)
+         =================================================================== -->
+    <aside class="floating-wa-wrap" aria-label="Quick WhatsApp Order">
+        <button type="button" class="floating-wa-btn" onclick="openGeneralWhatsApp()" aria-label="Chat WhatsApp untuk Pemesanan">
+            <span class="floating-pulse"></span>
+            <svg class="icon-wa" viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.634.07-1.782-.406-1.467-.608-2.42-2.102-2.493-2.2-.072-.099-.6-1.802-.6-1.536 0-.734.382-1.096.518-1.246.136-.149.297-.186.396-.186.099 0 .198.001.284.005.09.004.21-.034.33.253.123.297.42 1.025.457 1.1.037.074.062.161.012.26-.05.099-.075.161-.149.248-.074.086-.157.193-.223.26-.074.074-.151.155-.065.303.087.148.386.637.828 1.031.57.508 1.05.665 1.199.739.148.074.235.062.322-.037.086-.099.37-.433.47-.582.099-.148.198-.124.334-.074.136.05.865.408 1.014.482.148.075.247.112.284.174.037.062.037.359-.107.764zM12 2C6.477 2 2 6.477 2 12c0 1.891.528 3.66 1.448 5.174L2 22l4.961-1.301C8.423 21.574 10.155 22 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18.2c-1.636 0-3.177-.47-4.485-1.284l-.322-.2-2.956.775.789-2.883-.213-.339A8.158 8.158 0 0 1 3.8 12c0-4.521 3.679-8.2 8.2-8.2 4.521 0 8.2 3.679 8.2 8.2 0 4.521-3.679 8.2-8.2 8.2z"/>
+            </svg>
+            <span class="floating-tooltip">Order via WhatsApp</span>
+        </button>
+    </aside>
+
+    <!-- SCRIPTS (Ordered: Config -> Menu Data -> Application Engine) -->
+    <script src="js/config.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
