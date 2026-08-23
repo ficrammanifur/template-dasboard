@@ -39,7 +39,7 @@ const CONFIG = {
     
     googleMaps: "https://maps.app.goo.gl/j1deGttVkppkJW1Q7",
     address: "Jl. Mendut Raya No.16",
-    city: "Jakarta",
+    city: "Tangerang",
 
     // -------------------------------------------------------------------------
     // JAM OPERASIONAL
