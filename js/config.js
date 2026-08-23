@@ -20,10 +20,10 @@ const CONFIG = {
     // KONTAK WHATSAPP (SINGLE SOURCE OF TRUTH)
     // -------------------------------------------------------------------------
     // Format internasional tanpa tanda '+' atau spasi (contoh: 6282311363925)
-    whatsappNumber: "6282311363925",
+    whatsappNumber: "6288212159370",
     
     // Tampilan nomor untuk dibaca user
-    whatsappDisplayNumber: "0823-1136-3925",
+    whatsappDisplayNumber: "0882-1215-9370",
     
     // Pesan default saat user mengklik floating button atau tombol Order Now umum
     whatsappDefaultMessage: "Halo KULTUR SOCIAL CORNER, saya mau order.",
